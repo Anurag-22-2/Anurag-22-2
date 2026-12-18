@@ -45,7 +45,6 @@ I value clear architecture, practical experimentation, privacy-aware design, and
 
 </div>
 
-**Computer Science Foundations:** Data Structures & Algorithms (DSA) · Design & Analysis of Algorithms (DAA) · Database Management Systems (DBMS)
 
 ## GitHub Analytics
 
