@@ -15,30 +15,6 @@ I build across the software stack and explore intelligent systems that bring com
 
 I value clear architecture, practical experimentation, privacy-aware design, and building products that solve concrete problems.
 
-## Selected Work
-
-### 🧠 SwarmMind-FL
-**Privacy-first edge intelligence · Federated and decentralized systems**
-
-An exploration of collaborative, locally processed intelligence across edge nodes, designed to reduce dependence on centralized data processing.
-
-- **AI / Inference:** Python, PyTorch, Hugging Face Transformers
-- **Backend / Aggregation:** Node.js, Express.js, MongoDB
-- **Frontend:** React, HTML, CSS, JavaScript
-- **Model exploration:** Qwen2.5
-- **Live demo:** [swarm-mind-fl.vercel.app](https://swarm-mind-fl.vercel.app)
-- **Source:** [View repository →](https://github.com/Anurag-22-2/SwarmMind-FL)
-
-### ⚙️ SIH 2026
-A repository for work connected to the Smart India Hackathon 2026.
-
-[Explore repository →](https://github.com/Anurag-22-2/SIH--2026)
-
-### 🌐 Portfolio
-A React and TypeScript project built with Vite.
-
-[Explore repository →](https://github.com/Anurag-22-2/Portfolio-)
-
 ## Technical Toolkit
 
 <div align="center">
