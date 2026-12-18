@@ -1,18 +1,52 @@
-# 💫 About Me:
-I’m a Software Enthusiast  | Web Developer who believes that code is a tool to create impact. <br>Whether it's building a small utility script or a large-scale platform, <br>I enjoy every bit of the process. Beyond the terminal, <br>I'm an avid learner and a fan of open-source collaboration.
+# Hi, I'm Anurag Singh 👋
 
+**B.Tech Computer Science & Engineering | 2nd-Year Student**  
+Aspiring Software Developer · Exploring Data Science · Building through projects and consistent learning
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/anurag-singh-rajput) 
+I enjoy turning ideas into practical applications, understanding how systems work, and using data to find useful insights. I’m currently strengthening my computer science fundamentals while building hands-on projects.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Anurag-22-2&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Anurag-22-2&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Anurag-22-2&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## 🚀 My Two Focus Areas
+
+### 1. Software Development
+- Building responsive web interfaces with **HTML5, CSS3, JavaScript, and React**.
+- Learning backend development with **Node.js, Express.js, and MySQL**.
+- Practising programming in **C, C++, and Python**.
+- Strengthening **Data Structures, Algorithms, DAA, DBMS, and database management**.
+- Exploring cloud platforms including **AWS, Microsoft Azure, and Google Cloud**.
+
+### 2. Data Science
+- Developing Python programming and problem-solving skills.
+- Learning how to work with, organise, and analyse data.
+- Building foundations in databases, algorithms, and computational thinking.
+- Exploring data science workflows and cloud technologies through practice and projects.
+
+> I’m a second-year student, so these are my learning and development areas. I’m focused on building strong fundamentals and demonstrating progress through practical work.
+
+## 🧰 Tech Stack & Learning
+
+**Programming:** C, C++, Python, JavaScript  
+**Frontend:** HTML5, CSS3, React  
+**Backend:** Node.js, Express.js  
+**Database:** MySQL, DBMS, Database Management  
+**Computer Science:** Data Structures, Algorithms, Design and Analysis of Algorithms (DAA)  
+**Cloud (Exploring):** AWS, Microsoft Azure, Google Cloud
+
+## 🌐 Socials & Links
+
+- **LinkedIn:** [Anurag Singh](https://www.linkedin.com/in/anurag-singh-rajput/)
+- **GitHub:** [Anurag-22-2](https://github.com/Anurag-22-2)
+
+## 📌 Projects
+
+- **SwarmMind-FL:** [View repository](https://github.com/Anurag-22-2/SwarmMind-FL)
+- **SIH--2026:** [View repository](https://github.com/Anurag-22-2/SIH--2026)
+- **Portfolio:** [View repository](https://github.com/Anurag-22-2/Portfolio-)
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=Anurag-22-2&show_icons=true&theme=dark&hide_border=true)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Anurag-22-2&layout=compact&theme=dark&hide_border=true)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Anurag-22-2&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Currently learning, building, and improving — one project at a time.**
