@@ -15,6 +15,10 @@ I build across the software stack and explore intelligent systems that bring com
 
 I value clear architecture, practical experimentation, privacy-aware design, and building products that solve concrete problems.
 
+## Current Focus
+
+I am currently strengthening my foundations for **Data Science and Machine Learning Engineering** roles, with a focus on Python, SQL, statistics, data analysis, and practical ML workflows. I enjoy turning raw data into useful insights and building reliable applications around data-driven systems.
+
 ## Technical Toolkit
 
 <div align="center">
